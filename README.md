@@ -1,24 +1,45 @@
-# 💫 About Me:
- Full Stack & AI Developer with hands-on experience in building AI-powered SaaS products, modern <br>web applications, and intuitive user interfaces. Skilled in React, Tailwind CSS, PHP, MySQL, and Figma. Proven <br>ability to collaborate in cross-functional teams, deliver scalable solutions, and drive product innovation. Passionate <br>about leveraging AI and full stack technologies to solve real-world problems.
+<div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./light.svg">
+  <img src="./dark.svg" width="100%" alt="Momina Waheed Kiani, Full Stack and AI Developer. Terminal-style banner with an illustrated woman in a cap and hoodie working at a laptop.">
+</picture>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/momina-kayani-3a1792293) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@MOMINA WAHEED KIANI) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kayaniwaheed721@gmail.com) 
+[LinkedIn](https://www.linkedin.com/in/momina-waheed-kiani-3a1792293) &nbsp;·&nbsp; [Email](mailto:kayaniwaheed721@gmail.com) &nbsp;·&nbsp; [Repositories](https://github.com/KAYANI11-BOT?tab=repositories)
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=KAYANI11-BOT&theme=neon&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=KAYANI11-BOT&theme=neon&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=KAYANI11-BOT&theme=neon&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+</div>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## About
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=KAYANI11-BOT&limit=5&theme=dark&combine_all_yearly_contributions=true)
+I'm a student and a full stack and AI developer. I build AI-powered SaaS products, modern web applications and the interfaces people use them through.
 
----
-[![](https://komarev.com/ghpvc/?username=KAYANI11-BOT&icon=0&color=0)](https://visitcount.itsvg.in)
+- **Web:** React and Tailwind CSS on the front end, PHP and MySQL on the back end
+- **AI:** Python, with TensorFlow, PyTorch and scikit-learn
+- **Design:** interface design in Figma
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Featured projects
+
+| Project | What it does | Built with |
+| :-- | :-- | :-- |
+| [Online Grocery Store](https://github.com/KAYANI11-BOT/Online-Grocery-Store) | Product listings, cart, login and order history. Group project with Eman Amir Niazi. | HTML, CSS, JavaScript, PHP, MySQL |
+| [Inventory Management System](https://github.com/KAYANI11-BOT/-Inventory-Management-System-CRUD-Operations-) | Create, read, update and delete stock items through a responsive web interface. | HTML, CSS, PHP, MySQL |
+| [Library Management System](https://github.com/KAYANI11-BOT/Library-Mnagement-System) | Library operations organised into 7 modules. | C++ |
+| [Bank Management System](https://github.com/KAYANI11-BOT/Bank-Management-System) | Accounts, deposits, withdrawals and search, with file-based storage. | Object-oriented programming |
+| [Inventory System (console)](https://github.com/KAYANI11-BOT/Inventory-Management-System-OOP) | Console version of an inventory manager. | C++, OOP |
+| [Personal Portfolio](https://github.com/KAYANI11-BOT/-Personal-Portfolio-Website) | Responsive portfolio site with a project showcase. | HTML, CSS, JavaScript |
+
+## Engineering stack
+
+| Area | Tools |
+| :-- | :-- |
+| **Languages** | `C` `C++` `Python` `TypeScript` `PHP` |
+| **Front end** | `React` `Vite` `Tailwind CSS` `Bootstrap` |
+| **Back end** | `Laravel` `FastAPI` `JWT` `Apache` |
+| **Databases** | `MySQL` `MariaDB` `PostgreSQL` `Supabase` |
+| **AI and data** | `TensorFlow` `PyTorch` `Keras` `scikit-learn` `NumPy` `pandas` `SciPy` `Matplotlib` |
+| **Design and delivery** | `Figma` `Git` `GitHub` `Vercel` `Render` |
+
+## Connect
+
+Reach me on [LinkedIn](https://www.linkedin.com/in/momina-waheed-kiani-3a1792293) or by [email](mailto:kayaniwaheed721@gmail.com).
